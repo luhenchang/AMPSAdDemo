@@ -41,9 +41,8 @@ export default class EntryAbility extends UIAbility {
 
   //初始化广告SDK
   initAMPSSDK(context: common.Context) {
-    context as common.UIAbilityContext
     //===初始化
-    let config: AMPSInitConfig = new AMPSInitConfig.Builder(appId, this.context)
+    let config: AMPSInitConfig = new AMPSInitConfig.Builder(appId, context)
       //一下有很多可选参数，按照自己需求来，具体设置可参考文档
       //.set...具体可查看说明文档
       .build()
@@ -62,7 +61,6 @@ export default class EntryAbility extends UIAbility {
         console.log("--------asnp-initFailed-----")
       }
     }
-    AMPSAdSdk.testMode = true
     AMPSAdSdk.init(config, callback)
   }
 
