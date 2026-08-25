@@ -1,0 +1,19 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/NativeAdPage",
+    "pages/InterstitialPage",
+    "pages/NativeAdSet",
+    "pages/AdSplashTestPage",
+    "pages/SplashADSetPage",
+    "pages/SplashTestMainPage",
+    "pages/splash/SplashAdBySDKShowTestPage",
+    "pages/splash/SplashAdBySDKShowCmBottomTestPage",
+    "pages/splash/SplashAdCustomBuildTestPage",
+    "pages/splash/SplashAdCustomBuildBottomTestPage",
+    "pages/NativeSelfRenderAdPage",
+    "pages/AdSplashS2SPage",
+    "pages/splash/AMPSBuildSplashViewPage",
+    "pages/StringValidatorPage"
+  ]
+}

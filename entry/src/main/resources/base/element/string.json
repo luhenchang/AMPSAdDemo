@@ -1,0 +1,52 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "AMPS测试"
+    },
+    {
+      "name": "request_track",
+      "value": "访问广告标识"
+    },
+    {
+      "name": "splash_show_by_sdk",
+      "value": "【调用SDK】"
+    },
+    {
+      "name": "splash_show_by_custom",
+      "value": "【自定义】"
+    },
+    {
+      "name": "type_string",
+      "value": "类型:"
+    },
+    {
+      "name": "splash_ad",
+      "value": "开屏广告"
+    },
+    {
+      "name": "sdk_bottom_warm",
+      "value": "注意:调用SDK-设置SDK底部内容案例..."
+    },
+    {
+      "name": "sdk_no_bottom_warm",
+      "value": "注意:调用SDK-不设置给SDK底部内容案例..."
+    },
+    {
+      "name": "custom_bottom_warm",
+      "value": "注意:自定义开屏-页面内设置底部内容案例..."
+    },
+    {
+      "name": "custom_no_bottom_warm",
+      "value": "注意:自定义开屏-页面内不设置底部内容案例..."
+    }
+  ]
+}

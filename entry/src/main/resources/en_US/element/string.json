@@ -1,0 +1,52 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "AMPS测试"
+    },
+    {
+      "name": "request_track",
+      "value": "Visit the Advertising Logo"
+    },
+    {
+      "name": "splash_show_by_sdk",
+      "value": "【Call SDK】"
+    },
+    {
+      "name": "splash_show_by_custom",
+      "value": "【Customize】"
+    },
+    {
+      "name": "type_string",
+      "value": "Type:"
+    },
+    {
+      "name": "splash_ad",
+      "value": "SplashAd"
+    },
+    {
+      "name": "sdk_bottom_warm",
+      "value": "Note: Call the SDK - and set to the bottom of the SDK content..."
+    },
+    {
+      "name": "sdk_no_bottom_warm",
+      "value": "Note: Call the SDK - you don't need to set the content to the bottom of the SDK..."
+    },
+    {
+      "name": "custom_bottom_warm",
+      "value": "Note: Customize the opening screen - you need to set the bottom content by yourself..."
+    },
+    {
+      "name": "custom_no_bottom_warm",
+      "value": "Note: Customize the opening screen - you don't need to set the bottom content yourself..."
+    }
+  ]
+}
